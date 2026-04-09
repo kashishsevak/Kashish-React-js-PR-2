@@ -1,0 +1,20 @@
+.resume .resume-summry h5 {
+    color: color-mix(in srgb, #5a656e, transparent 20%);
+}
+
+.resume .resume-summry p,.resume .resume-summry ul li {
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.resume .resume-summry::before {
+    content: "";
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    left: -9px;
+    top: 0;
+    background: #f2f6f9;
+    border: 2px solid #d43076;
+}

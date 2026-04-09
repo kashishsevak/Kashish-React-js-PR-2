@@ -1,0 +1,19 @@
+.navbar .navbar-brand {
+    font-family: "Playfair Display", sans-serif;
+    font-size: 30px;
+    color: #2C497A;
+    font-weight: 700;
+}
+
+.navbar .navbar-nav .nav-item .nav-link {
+    color: #5a656e;
+    transition: all 0.3s ease;
+}
+
+.navbar .navbar-nav .nav-item .nav-link:hover{
+    color: #d43076;
+}
+
+.text-danger,.bg-danger{
+    color: #d43076 !important;
+}
